@@ -119,7 +119,7 @@ export function ThumbnailDownloader() {
               onClick={() => handleDownload(THUMBNAIL_QUALITIES[0])}
               className="rounded-xl bg-violet-500 px-4 py-2.5 text-sm font-semibold text-white disabled:opacity-50"
             >
-              {busy === "max" ? "Saving…" : "Download 4K / Max"}
+              {busy === "max" ? "Saving…" : "Download Max HD (up to 1280×720)"}
             </button>
             {!hdOk && loaded.max && (
               <p className="self-center text-xs text-amber-300">

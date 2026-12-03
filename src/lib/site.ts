@@ -1,13 +1,13 @@
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://creatorkittools.com";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://creatorkit-tools-ten.vercel.app";
 
 export const SITE = {
   name: "CreatorKit Tools",
-  tagline: "Free browser tools for YouTubers and video editors",
+  tagline: "Free creator tools for YouTubers and video editors",
   description:
-    "CreatorKit Tools is a fast, privacy-first toolkit for YouTubers and video editors worldwide. Download YouTube thumbnails, estimate video file size from bitrate, and check TikTok, Shorts, and Reels safe zones — 100% in your browser.",
+    "Download YouTube thumbnails, estimate video export sizes, and check social video safe zones. No signup. Your files stay on your device.",
   url: SITE_URL,
-  email: "hello@creatorkit.tools",
+  email: "wk915471@gmail.com",
   locale: "en-US",
 } as const;
 
@@ -15,10 +15,10 @@ export const TOOLS = [
   {
     slug: "youtube-thumbnail-downloader",
     href: "/tools/youtube-thumbnail-downloader",
-    title: "YouTube Thumbnail Downloader & Previewer",
+    title: "YouTube Thumbnail Downloader & Previewer — Max HD (up to 1280×720)",
     shortTitle: "Thumbnail Downloader",
     description:
-      "Paste any YouTube URL to extract the video ID, download HD thumbnails, and preview how the art looks in Desktop vs Mobile feeds.",
+      "Paste a YouTube URL to download Max HD thumbnails (up to 1280×720) and preview them in desktop and mobile feeds.",
     keyword: "YouTube thumbnail downloader",
   },
   {

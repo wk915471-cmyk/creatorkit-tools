@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import { AdSensePlaceholder } from "@/components/AdSensePlaceholder";
 import { Faq } from "@/components/Faq";
 import { HowToGuide } from "@/components/HowToGuide";
 import type { FaqItem } from "@/lib/content";
@@ -31,13 +30,7 @@ export function ToolShell({
         <p className="mt-3 max-w-2xl text-base leading-7 text-zinc-400">{description}</p>
       </div>
 
-      <AdSensePlaceholder position="above" />
-
-      <div className="mx-auto mt-6 max-w-6xl px-4">{children}</div>
-
-      <div className="mt-6">
-        <AdSensePlaceholder position="below" />
-      </div>
+      <div className="mx-auto max-w-6xl px-4">{children}</div>
 
       <div className="mx-auto max-w-6xl px-4">
         <HowToGuide title={guideTitle} body={guideBody} />

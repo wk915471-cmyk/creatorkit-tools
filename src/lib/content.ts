@@ -1,13 +1,13 @@
 export type FaqItem = { q: string; a: string };
 
 export const thumbnailGuide = `
-How to download a YouTube thumbnail in HD (and why previewing it first matters)
+How to download a YouTube thumbnail in Max HD (and why previewing it first matters)
 
 YouTube thumbnails are the billboard of every video in a feed. A strong still can double click-through rate; a cropped or muddy one can bury an otherwise great edit. CreatorKit’s YouTube Thumbnail Downloader & Previewer runs entirely in your browser: you paste a public YouTube link, we extract the eleven-character video ID, and we load the official stills YouTube already hosts on i.ytimg.com. Nothing is uploaded to our servers because we do not have any.
 
 Start by copying a watch URL (youtube.com/watch?v=…), a short link (youtu.be/…), a Shorts URL, an embed URL, or even a Live URL. You can also paste the raw video ID. Hit preview. The tool validates the ID, then requests maxresdefault.jpg (the highest public resolution, typically 1280×720), hq720.jpg, sddefault.jpg, hqdefault.jpg, and smaller fallbacks. If a video was published before YouTube generated a true max-resolution still, the CDN may return a tiny 120×90 placeholder. We detect that and fall back so you are not downloading a grey square by mistake.
 
-Use the HD button when you need a clean 1280×720 file for mood boards, end screens, or comparing your own custom thumbnail against the auto-generated frame. The 4K / Max button requests the same highest public still. YouTube does not publish a separate 3840×2160 thumbnail on the public image CDN; creators who need a true 4K still should export a frame from the original master. We still label the control clearly so you always grab the best available file in one click. Thumbnail files download directly to your device as JPGs.
+Use the Max HD button when you need a file up to 1280×720 for mood boards, end screens, or comparing your own custom thumbnail against the auto-generated frame. It requests YouTube’s highest public still, which is typically 1280×720. Thumbnail files download directly to your device as JPGs.
 
 The live Desktop vs Mobile preview is the part most “thumbnail grabbers” skip. Desktop YouTube shows a wide 16:9 card with title, channel name, and view metadata beneath the image. Mobile YouTube stacks a slightly tighter card, larger type, and a circular avatar. Text that looks balanced in Photoshop’s 1280×720 artboard can sit under a duration badge or feel cramped on a phone. Drop your downloaded still into this preview before you upload. Check contrast against the dark YouTube chrome, keep faces out of the lower-right duration pill, and avoid tiny type that vanishes on a small screen.
 
@@ -24,8 +24,8 @@ export const thumbnailFaqs: FaqItem[] = [
     a: "Watch, youtu.be short links, Shorts, embed, live, music.youtube.com, youtube-nocookie.com, mobile m.youtube.com, and a raw 11-character video ID all work. The parser reads the v= parameter or the path segment after /shorts/, /embed/, /live/, or /v/.",
   },
   {
-    q: "Is there a real 4K YouTube thumbnail file?",
-    a: "YouTube’s public thumbnail CDN typically tops out at 1280×720 (maxresdefault.jpg). The 4K / Max button fetches that highest public still. True 4K frames must be exported from your master video file.",
+    q: "What is the maximum thumbnail size?",
+    a: "YouTube’s public thumbnail CDN typically tops out at 1280×720 (maxresdefault.jpg). Choose Max HD to request the highest public still available for the video.",
   },
   {
     q: "Does this tool store the videos I look up?",

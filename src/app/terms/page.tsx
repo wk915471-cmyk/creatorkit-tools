@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import { LegalLayout } from "@/components/LegalLayout";
+import { createPageMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Terms of Service",
-  description: `Terms for using ${SITE.name}, including acceptable use of YouTube thumbnails and overlays.`,
-};
+export const metadata = createPageMetadata(
+  `${SITE.name} Terms of Service`,
+  `Read the terms for using ${SITE.name}'s thumbnail, video sizing, and social safe-zone tools.`,
+  "/terms",
+);
 
 export default function TermsPage() {
   return (

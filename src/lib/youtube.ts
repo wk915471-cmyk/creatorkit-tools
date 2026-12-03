@@ -6,17 +6,15 @@ export type ThumbnailQuality = {
   filenameSuffix: string;
   typicalSize: string;
   isHd?: boolean;
-  is4kAttempt?: boolean;
 };
 
 export const THUMBNAIL_QUALITIES: ThumbnailQuality[] = [
   {
     key: "max",
-    label: "4K / Max resolution",
+    label: "Max HD (up to 1280×720)",
     filenameSuffix: "maxres",
     typicalSize: "1280×720 (highest public still)",
     isHd: true,
-    is4kAttempt: true,
   },
   {
     key: "hq720",

@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import { ContactForm } from "@/components/ContactForm";
+import { createPageMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Contact Us",
-  description: `Contact ${SITE.name}. Forms open a local email draft — nothing is stored on a server.`,
-};
+export const metadata = createPageMetadata(
+  `Contact ${SITE.name}`,
+  `Get in touch with ${SITE.name} about creator tools, feedback, or support.`,
+  "/contact",
+);
 
 export default function ContactPage() {
   return (
@@ -16,7 +17,7 @@ export default function ContactPage() {
         <a className="text-cyan-300 underline" href={`mailto:${SITE.email}`}>
           {SITE.email}
         </a>{" "}
-        so we can keep hosting costs at zero.
+        so we can reply to your message.
       </p>
       <ContactForm />
     </article>

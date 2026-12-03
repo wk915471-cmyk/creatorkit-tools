@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import { LegalLayout } from "@/components/LegalLayout";
+import { createPageMetadata } from "@/lib/metadata";
 import { SITE } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "About Us",
-  description: `About ${SITE.name}: privacy-first, client-side tools for YouTubers and editors worldwide.`,
-};
+export const metadata = createPageMetadata(
+  `About ${SITE.name} | Creator Tools`,
+  `Meet ${SITE.name}, a set of easy-to-use tools for YouTubers and video editors.`,
+  "/about",
+);
 
 export default function AboutPage() {
   return (

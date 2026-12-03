@@ -1,30 +1,14 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { WebApplicationJsonLd } from "@/components/WebApplicationJsonLd";
+import { createPageMetadata } from "@/lib/metadata";
 import { SITE, SITE_URL, TOOLS } from "@/lib/site";
 
 const title =
   "CreatorKit Tools — Free YouTube Thumbnail Downloader, Safe-Zone Checker & Bitrate Calculator";
 const description =
-  "Free creator tools to download YouTube thumbnails in HD or 4K, preview feeds, check TikTok, Shorts, and Reels safe zones, and estimate video bitrate and file size.";
+  "Free creator tools to download YouTube thumbnails in Max HD (up to 1280×720), preview feeds, check social video safe zones, and estimate export sizes. No signup; your files stay on your device.";
 
-export const metadata: Metadata = {
-  title: { absolute: title },
-  description,
-  alternates: { canonical: "/" },
-  openGraph: {
-    type: "website",
-    url: SITE_URL,
-    siteName: SITE.name,
-    title,
-    description,
-  },
-  twitter: {
-    card: "summary_large_image",
-    title,
-    description,
-  },
-};
+export const metadata = createPageMetadata(title, description, "/");
 
 export default function Home() {
   return (
@@ -89,8 +73,8 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-3">
           {[
             {
-              title: "Zero backend cost",
-              body: "Every calculator and preview runs in your browser. No accounts, no uploads to our servers, no API bills.",
+              title: "Private by design",
+              body: "No signup. Your files stay on your device while you preview and plan in your browser.",
             },
             {
               title: "Built for CTR and delivery",

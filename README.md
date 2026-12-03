@@ -18,6 +18,14 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## Site URL
+
+The canonical URL, sitemap, robots file, and social metadata use `NEXT_PUBLIC_SITE_URL`. Set it to your domain in `.env.local` and in your deployment environment when you switch domains. Without it, the site uses its current Vercel URL.
+
+```env
+NEXT_PUBLIC_SITE_URL=https://example.com
+```
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
