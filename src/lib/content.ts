@@ -89,7 +89,7 @@ How to check TikTok, YouTube Shorts, and Instagram Reels safe zones before you e
 
 Vertical video is no longer a side format. Shorts, Reels, and TikTok are how many viewers meet a channel for the first time. The painful part is not the 9:16 crop — it is the chrome. Captions, username rows, like columns, search icons, and bottom navigation sit on top of your frame. Text that was perfectly readable in Premiere can vanish under an app button or caption bar.
 
-CreatorKit’s Social Media Safe-Zone Checker lets you upload a 9:16 still (PNG, JPG, or WebP) and overlay realistic UI for TikTok, YouTube Shorts, and Instagram Reels. The image never leaves your laptop: FileReader loads it into memory, we draw it in a 9:16 stage, and the overlays are pure HTML. Switch platforms with one tap. If your file is not close to 9:16 we warn you, then letterbox or cover so you can still judge the layout.
+CreatorKit’s Social Media Safe-Zone Checker supports images (PNG, JPG, or WebP) and videos (MP4, WebM, or MOV) with realistic UI overlays for TikTok, YouTube Shorts, and Instagram Reels. Your file is opened locally in your browser and displayed in a 9:16 stage; it never leaves your device. Switch platforms with one tap. If your file is not close to 9:16 we warn you, then letterbox or cover so you can still judge the layout.
 
 What to look for. On TikTok, the right-side stack (profile, like, comment, bookmark, share) and the spinning record sit over the lower-right third. Usernames and captions occupy a band above the home bar. On YouTube Shorts, likes, comments, share, and remix hug the right edge while the title and channel row compete with captions near the bottom; a search icon and camera live at the top. Instagram Reels add a similar right rail plus audio credits and a more compact caption. If your hook text, price, or URL lives in those bands, it will be eaten on device.
 
@@ -108,8 +108,8 @@ export const safeZoneFaqs: FaqItem[] = [
     a: "9:16 is the target (for example 1080×1920). Ratios within about 5% still work. Other ratios can be uploaded but will be fitted into a 9:16 stage so the overlay stays honest.",
   },
   {
-    q: "Is my image uploaded to a server?",
-    a: "No. The file is read locally with the browser File API and drawn onto the page. Refreshing or closing the tab drops it from memory.",
+    q: "Are my images or videos uploaded to a server?",
+    a: "No. Images (PNG, JPG, WebP) and videos (MP4, WebM, MOV) are opened locally in your browser and displayed on the page. Your file never leaves your device.",
   },
   {
     q: "Are the overlays pixel-perfect to every app version?",
