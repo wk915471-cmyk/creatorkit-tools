@@ -26,6 +26,11 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/blog" className="text-sm text-zinc-300 hover:text-white">
+                Blog
+              </Link>
+            </li>
           </ul>
         </div>
         <div>

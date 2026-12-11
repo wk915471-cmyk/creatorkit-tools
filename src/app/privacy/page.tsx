@@ -30,7 +30,10 @@ export default function PrivacyPage() {
       <h2>Cookies and ads</h2>
       <p>
         The current build does not set first-party analytics cookies. No ads are currently shown on
-        this site.
+        this site. If Google AdSense is enabled in the future, Google and third-party vendors may
+        use cookies to serve ads based on your prior visits to this site or other websites. You can
+        opt out of personalized advertising through Google Ads Settings. You can also manage
+        cookies in your browser settings; disabling cookies may affect ad personalization.
       </p>
       <h2>Contact</h2>
       <p>

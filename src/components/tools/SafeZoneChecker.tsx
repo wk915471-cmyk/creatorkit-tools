@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 
-type Platform = "tiktok" | "shorts" | "reels";
+type Platform = "tiktok" | "shorts" | "reels" | "stories";
 type MediaType = "image" | "video";
 type Framing = "fill" | "fit";
 
@@ -12,6 +12,7 @@ const PLATFORMS: { id: Platform; label: string }[] = [
   { id: "tiktok", label: "TikTok" },
   { id: "shorts", label: "YouTube Shorts" },
   { id: "reels", label: "Instagram Reels" },
+  { id: "stories", label: "Instagram Story" },
 ];
 
 export function SafeZoneChecker() {
@@ -87,7 +88,8 @@ export function SafeZoneChecker() {
   const overlay = useMemo(() => {
     if (platform === "tiktok") return <TikTokOverlay />;
     if (platform === "shorts") return <ShortsOverlay />;
-    return <ReelsOverlay />;
+    if (platform === "reels") return <ReelsOverlay />;
+    return <StoryOverlay />;
   }, [platform]);
 
   return (
@@ -345,6 +347,30 @@ function ReelsOverlay() {
           Reels captions and audio credits occupy this lower band.
         </p>
         <p className="mt-2 text-[11px] text-white/70">♪ Audio · Original audio</p>
+      </div>
+    </>
+  );
+}
+
+function StoryOverlay() {
+  return (
+    <>
+      <div className="absolute left-0 right-0 top-0 flex items-center gap-1 px-3 pt-3">
+        {[0, 1, 2].map((item) => (
+          <span key={item} className="h-0.5 flex-1 rounded bg-white/70" />
+        ))}
+      </div>
+      <div className="absolute left-3 top-7 flex items-center gap-2 text-white">
+        <span className="h-8 w-8 rounded-full border border-white/80 bg-gradient-to-br from-amber-300 to-fuchsia-500" />
+        <span className="text-xs font-semibold">yourstory</span>
+        <span className="text-[10px] text-white/70">12h</span>
+      </div>
+      <div className="absolute bottom-0 left-0 right-0 flex items-center gap-2 px-3 pb-4 text-white">
+        <span className="flex-1 rounded-full border border-white/80 px-3 py-2 text-xs">
+          Reply to story...
+        </span>
+        <span className="text-xl">♡</span>
+        <span className="text-lg">➤</span>
       </div>
     </>
   );

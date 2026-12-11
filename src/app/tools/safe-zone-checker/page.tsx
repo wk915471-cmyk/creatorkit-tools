@@ -7,9 +7,9 @@ import { SITE_URL, TOOLS } from "@/lib/site";
 
 const tool = TOOLS[2];
 const title =
-  "TikTok, YouTube Shorts & Instagram Reels Safe-Zone Checker (Image & Video)";
+  "Instagram Story Safe Zone & TikTok & Reels Ads Safe Zone Checker";
 const description =
-  "Preview images and MP4 videos in TikTok, YouTube Shorts, and Instagram Reels layouts. Check safe zones and framing before you publish, free in your browser.";
+  "Check an Instagram Story Safe Zone and TikTok & Reels Ads Safe Zone with image and video overlays. Review framing before publishing, free in your browser.";
 
 export const metadata = createPageMetadata(title, description, tool.href);
 
