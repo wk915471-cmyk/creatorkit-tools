@@ -38,6 +38,16 @@ export function Header() {
               </Link>
             );
           })}
+          <Link
+            href="/blog"
+            className={`rounded-lg px-3 py-2 text-sm font-medium transition ${
+              pathname.startsWith("/blog")
+                ? "bg-white/10 text-white"
+                : "text-zinc-300 hover:bg-white/5 hover:text-white"
+            }`}
+          >
+            Blog
+          </Link>
         </nav>
 
         <button
@@ -70,6 +80,13 @@ export function Header() {
               {tool.shortTitle}
             </Link>
           ))}
+          <Link
+            href="/blog"
+            onClick={() => setOpen(false)}
+            className="block rounded-lg px-3 py-3 text-sm font-medium text-zinc-200 hover:bg-white/5"
+          >
+            Blog
+          </Link>
         </nav>
       )}
     </header>

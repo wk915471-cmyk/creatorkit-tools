@@ -85,13 +85,15 @@ export const bitrateFaqs: FaqItem[] = [
 ];
 
 export const safeZoneGuide = `
-How to check TikTok, YouTube Shorts, and Instagram Reels safe zones before you export
+How to check Instagram Story, TikTok, YouTube Shorts, and Instagram Reels safe zones before you export
 
 Vertical video is no longer a side format. Shorts, Reels, and TikTok are how many viewers meet a channel for the first time. The painful part is not the 9:16 crop — it is the chrome. Captions, username rows, like columns, search icons, and bottom navigation sit on top of your frame. Text that was perfectly readable in Premiere can vanish under an app button or caption bar.
 
 CreatorKit’s Social Media Safe-Zone Checker supports images (PNG, JPG, or WebP) and videos (MP4, WebM, or MOV) with realistic UI overlays for TikTok, YouTube Shorts, and Instagram Reels. Your file is opened locally in your browser and displayed in a 9:16 stage; it never leaves your device. Switch platforms with one tap. If your file is not close to 9:16 we warn you, then letterbox or cover so you can still judge the layout.
 
 What to look for. On TikTok, the right-side stack (profile, like, comment, bookmark, share) and the spinning record sit over the lower-right third. Usernames and captions occupy a band above the home bar. On YouTube Shorts, likes, comments, share, and remix hug the right edge while the title and channel row compete with captions near the bottom; a search icon and camera live at the top. Instagram Reels add a similar right rail plus audio credits and a more compact caption. If your hook text, price, or URL lives in those bands, it will be eaten on device.
+
+Instagram Stories use a different viewing rhythm: progress bars and the account header sit at the top, while reply and reaction controls occupy the bottom. Keep a brand name, product, or call to action away from both edges, and leave the central area open enough for the Story to read at a glance. For an Instagram Story Safe Zone check, select the Story preset and keep critical information clear of those controls. For a TikTok & Reels Ads Safe Zone review, treat buttons and captions as occupied space, place offer text and disclaimers well inside the frame, and preview the final CTA in the actual ad placement before launch.
 
 A practical rule: keep essential type and logos inside a center “safe” rectangle — roughly the middle 80% of width and the middle 70% of height, with extra padding at the bottom for captions. Burned-in subtitles should sit slightly higher than you would place them on a clean 9:16 because every app draws its own caption layer. Faces in talking-head Shorts belong in the upper two-thirds so the chin is not covered by the username.
 
@@ -103,6 +105,14 @@ If text collides, move it — do not shrink it below about 7% of frame height fo
 `.trim();
 
 export const safeZoneFaqs: FaqItem[] = [
+  {
+    q: "Where should text go in an Instagram Story?",
+    a: "Keep key copy clear of the top progress/header area and the bottom reply controls. The Story preset shows common interface bands; check the actual placement because platform layouts can change.",
+  },
+  {
+    q: "Can I use this to check TikTok and Reels ads?",
+    a: "Yes, use the TikTok or Instagram Reels overlay to identify common areas covered by controls and captions. Ad placements vary, so leave extra room around CTAs, disclaimers, and essential product details and review them in the platform preview.",
+  },
   {
     q: "What aspect ratio should I upload?",
     a: "9:16 is the target (for example 1080×1920). Ratios within about 5% still work. Other ratios can be uploaded but will be fitted into a 9:16 stage so the overlay stays honest.",

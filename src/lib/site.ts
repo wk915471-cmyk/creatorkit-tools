@@ -1,5 +1,4 @@
-export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://creatorkitbase.com";
+export const SITE_URL = "https://www.creatorkitbase.com";
 
 export const SITE = {
   name: "CreatorKit Tools",
@@ -36,7 +35,7 @@ export const TOOLS = [
     title: "Social Media Safe-Zone Checker",
     shortTitle: "Safe-Zone Checker",
     description:
-      "Preview images and MP4 videos with TikTok, YouTube Shorts, and Instagram Reels overlays so text and logos stay inside safe zones.",
+      "Preview images and MP4 videos with TikTok, YouTube Shorts, Instagram Reels, and Instagram Story overlays so text and logos stay inside safe zones.",
     keyword: "TikTok safe zone checker",
   },
 ] as const;

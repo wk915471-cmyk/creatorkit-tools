@@ -20,11 +20,7 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 ## Site URL
 
-The canonical URL, sitemap, robots file, and social metadata use `NEXT_PUBLIC_SITE_URL`. Set it to your domain in `.env.local` and in your deployment environment when you switch domains. Without it, the site uses its current Vercel URL.
-
-```env
-NEXT_PUBLIC_SITE_URL=https://example.com
-```
+The canonical site URL is `https://www.creatorkitbase.com`, configured in `src/lib/site.ts` and used for metadata, sitemap, and robots output. Requests to the previous Vercel hostname and the non-www domain are permanently redirected to the canonical hostname.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 

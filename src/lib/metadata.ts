@@ -13,7 +13,7 @@ export function createPageMetadata(
   return {
     title: { absolute: title },
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: path },
     openGraph: {
       type: "website",
       url,

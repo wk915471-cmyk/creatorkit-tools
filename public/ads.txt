@@ -1,0 +1,2 @@
+# After AdSense approval, replace pub-XXXXXXXXXXXXXXXX with your publisher ID and remove the leading # from the seller line.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
